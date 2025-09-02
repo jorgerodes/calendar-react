@@ -1,22 +1,7 @@
+# Calendario en React
 
 
-Repositorio que muestra una **estructura mínima y profesional** para aplicaciones **React 19+ con TypeScript**: componentes funcionales, hooks, enrutamiento y pruebas.
-
-## Estructura
-
-```text
-/src
-  /app            App.tsx, main.tsx, providers
-  /pages          Páginas (rutas) de alto nivel
-  /components     Componentes reutilizables (UI + contenedores)
-  /hooks          Custom hooks (useFetch, useForm, etc.)
-  /context        Estado global (Context/Redux Toolkit) y providers
-  /routes         Configuración de React Router
-  /services       API clients, mapeos y adaptadores (fetch/axios)
-  /models         Tipos/DTOs compartidos
-  /styles         Estilos globales/utilidades (CSS modules/Tailwind)
-  /tests          Unit/Integration tests (RTL + Vitest/Jest)
-```
+Repositorio que muestra una **estructura mínima y profesional** para aplicaciones **React 19+**: componentes funcionales, hooks, y enrutamiento.
 
 ## Principios clave
 
@@ -34,6 +19,6 @@ Repositorio que muestra una **estructura mínima y profesional** para aplicacion
 * **Redux Toolkit** o **Context** (estado global)
 * **React Hook Form** + **Zod/Yup** (formularios y validación)
 * **Axios/Fetch** (HTTP)
-* **Testing Library** + **Vitest/Jest** (tests)
+
 
 
