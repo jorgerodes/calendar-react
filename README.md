@@ -1,4 +1,4 @@
-# Plantilla React (resumida)
+
 
 Repositorio que muestra una **estructura mínima y profesional** para aplicaciones **React 19+ con TypeScript**: componentes funcionales, hooks, enrutamiento y pruebas.
 
